@@ -1,11 +1,9 @@
-- 👋 Hi, I’m @SilviaFabbri
-- 👀 I’m interested in development
-- 🌱 I’m currently learning Java, docker, Redis
-- 💞️ I’m looking to collaborate in program development
-- 📫 How to reach me: laje82@gmail.com
+## Ciao, sono Silvia 👋
 
+Web designer e sviluppatrice freelance a Castrocaro Terme (FC).
 
-<!---
-SilviaFabbri/SilviaFabbri is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🌐 Siti web su misura in WordPress, con attenzione a SEO locale e GEO
+- 💻 Applicazioni web e desktop
+- 🌱 Sto approfondendo Java, Docker e Redis
+- 🤝 Mi interessano collaborazioni nello sviluppo di software
+- 📫 info@silvia-fabbri.it · [silvia-fabbri.it](https://silvia-fabbri.it)
